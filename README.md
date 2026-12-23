@@ -1,9 +1,14 @@
 ##  <img src="https://user-images.githubusercontent.com/49465310/124341427-3e168380-dbf7-11eb-960b-77cbd22b499c.gif" width="57" height="57"> About Soichiro Ono
 
-hi, I'm Soichiro Ono, a passionate full stack web developer and software engineer from Sunrize Country. 🌅⛩🇯🇵 
-I am currently in Tokyo, building web services with Ruby on Rails, React and MySQL on GCP 🚁🛸🚀
-These days I also automate my dev workflow with Claude Code and GitHub Actions 🤖
-I love soccer⚽, basketball🏀, board game🎲, workout💪, watching NBA⛹ and playing Mobile Legends🎮
+Hi, I'm Soichiro Ono 👋
+
+| | |
+|---|---|
+| 🧑‍💻 **Role** | Full stack web developer / software engineer |
+| 📍 **Based in** | Tokyo, Japan 🌅⛩🇯🇵 |
+| 🛠 **Stack** | Ruby on Rails · React · MySQL · GCP 🚁🛸🚀 |
+| 🤖 **Recently** | Automating my dev workflow with Claude Code and GitHub Actions |
+| ❤️ **Likes** | Soccer ⚽ · Basketball 🏀 · Board games 🎲 · Workout 💪 · Watching NBA ⛹ · Mobile Legends 🎮 |
 
 ## 💼 What I'm Doing Now
 
