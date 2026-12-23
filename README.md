@@ -1,4 +1,4 @@
-## <img align="absmiddle" src="https://user-images.githubusercontent.com/49465310/124341427-3e168380-dbf7-11eb-960b-77cbd22b499c.gif" width="57" height="57"> About Soichiro Ono
+## <img align="absmiddle" src="https://raw.githubusercontent.com/sowiriro/Sowiriro/main/images/manaphy.gif" width="44" height="44"> About Soichiro Ono
 
 Hi, I'm Soichiro Ono 👋
 
