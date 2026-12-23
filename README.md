@@ -5,6 +5,19 @@ I am currently in Tokyo, building web services with Ruby on Rails, React and MyS
 These days I also automate my dev workflow with Claude Code and GitHub Actions 🤖
 I love soccer⚽, basketball🏀, board game🎲, workout💪, watching NBA⛹ and playing Mobile Legends🎮
 
+## 💼 What I'm Doing Now
+
+**Software Engineer @ a mobility startup in Tokyo** (2022 – present)
+
+- 🛫 Build and run a consumer booking platform and its admin console (Ruby on Rails / React / MySQL)
+- 🎫 Develop membership plans for partner companies: from design docs and DB design to release and CS documentation
+- ☁️ Run the infrastructure on GCP (Cloud Run / Cloud SQL), managed with Terraform
+- 🤖 Built an AI-driven dev workflow: Claude Code implements issues in parallel git worktrees and GitHub Actions, opens draft PRs, and handles review comments
+- 🎨 Improve frontend quality: stylelint rollout, CSS componentization, visual regression checks with screenshots
+- 📊 Measure features with GA4 / BigQuery / Redash
+
+**In numbers (2026)**: 1,400+ PRs merged · 1,800+ PRs reviewed
+
 ## <img src="https://github.com/Sowiriro/Sowiriro/assets/49465310/9f5c1da9-7d44-4519-83d1-a26f37bae9ce" width="50" height="50"> Languages and Tools
 
 <img align="right" src="https://github.com/Sowiriro/Sowiriro/assets/49465310/a674cca0-8045-4ea2-b71c-f91fced9971a" width="40%" height="20%" />
